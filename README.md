@@ -235,7 +235,9 @@ public class ResultActivity extends AppCompatActivity {
 ## 5. OUTPUT
 
 **Expected Output:**
-<img width="1920" height="1080" alt="Screenshot (210)" src="https://github.com/user-attachments/assets/d4bd76cf-1260-4e69-8740-3b5284ab7204" />
+<img width="1920" height="1080" alt="Screenshot (208)" src="https://github.com/user-attachments/assets/6b28856b-0f28-4006-a01f-e4cf836b57f2" />
+
+<img width="1920" height="1080" alt="Screenshot (209)" src="https://github.com/user-attachments/assets/faa3b11f-1f57-40b6-b673-b406313e5228" />
 
 
 Answer: 100
